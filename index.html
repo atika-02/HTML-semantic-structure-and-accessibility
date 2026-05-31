@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Optimization -->
+    <title>Atika | Portfolio & Full-Stack Developer</title>
+    <meta name="description" content="Professional portfolio of Atika, an IT student specializing in full-stack development, software architecture, and database management.">
+    <meta name="keywords" content="Atika, Portfolio, IT Student, Full-Stack Developer, Software Architecture, Web Development">
+    <meta name="author" content="Atika">
+    
+    <!-- Basic styling for clear layout visibility -->
+    <style>
+        :root { font-family: system-ui, sans-serif; line-height: 1.5; }
+        body { margin: 0; padding: 0; }
+        header, nav, main, section, footer { padding: 1rem; margin: 0.5rem; border: 1px dashed #ccc; }
+        nav ul { list-style: none; padding: 0; display: flex; gap: 1rem; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+        /* Focus styles for keyboard accessibility */
+        *:focus-visible { outline: 3px solid #005fcc; outline-offset: 2px; }
+    </style>
+</head>
+<body>
+
+    <!-- Skip Link for Keyboard Accessibility (WCAG 2.4.1) -->
+    <a href="#main-content" class="sr-only" focusable="true">Skip to main content</a>
+
+    <!-- Landmark: Header -->
+    <header role="banner">
+        <h1>Atika's Portfolio</h1>
+        <p>IT Student & Software Developer</p>
+    </header>
+
+    <!-- Landmark: Navigation -->
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Landmark: Main Content -->
+    <main id="main-content">
+        
+        <!-- Section: Introduction -->
+        <section aria-labelledby="intro-heading">
+            <h2 id="intro-heading">Welcome</h2>
+            <p>Hello! I am an IT student focusing on building clean, accessible, and highly functional digital environments.</p>
+        </section>
+
+        <!-- Section: Core Capabilities/Overview -->
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Areas of Focus</h2>
+            <article>
+                <h3>Software Architecture</h3>
+                <p>Designing structured systems utilizing comprehensive UML modeling and behavioral diagrams.</p>
+            </article>
+            <article>
+                <h3>Full-Stack Development</h3>
+                <p>Building applications with robust backend logic, database integrations, and responsive user interfaces.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Landmark: Footer -->
+    <role role="contentinfo">
+        <footer>
+            <p>&copy; 2026 Atika. All rights reserved.</p>
+        </footer>
+    </role>
+
+</body>
+</html>
